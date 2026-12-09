@@ -12,15 +12,11 @@
 
 Anatolia-Zenith atmosferik istasyonunda geçen, Three.js tabanlı 3D kriz yönetimi ve hayatta kalma simülasyonu.
 
-## Oyun / Uygulama Görselleri
+## Oyun / Uygulama Görseleri
 
-| Başlangıç ekranı | Komuta köprüsü ve oynanış |
-|---|---|
-| ![Başlangıç ekranı](docs/ekran-1-baslangic.png) | ![Komuta köprüsü ve oynanış](docs/ekran-2-komuta-koprusu.png) |
-
-| Üst katman görünümü | Zirve katman görev görünümü |
-|---|---|
-| ![Üst katman görünümü](docs/ekran-3-ust-katman.png) | ![Zirve katman görev görünümü](docs/ekran-4-zirve-gorev.png) |
+<p align="center">
+  <img src="docs/ekran-1-baslangic.png" alt="STRATOS: The Lightning Harvester ekran görünümü" width="800">
+</p>
 
 ## Özellikler
 
