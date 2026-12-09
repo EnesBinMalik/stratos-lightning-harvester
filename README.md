@@ -14,13 +14,13 @@ Anatolia-Zenith atmosferik istasyonunda geçen, Three.js tabanlı 3D kriz yönet
 
 ## Oyun / Uygulama Görselleri
 
-| Başlangıç ekranı | Görev ve oynanış ekranı |
+| Başlangıç ekranı | Komuta köprüsü ve oynanış |
 |---|---|
-| ![Başlangıç ekranı](docs/ekran-1-baslangic.png) | ![Görev ve oynanış ekranı](docs/ekran-2-gorev.png) |
+| ![Başlangıç ekranı](docs/ekran-1-baslangic.png) | ![Komuta köprüsü ve oynanış](docs/ekran-2-komuta-koprusu.png) |
 
-| İstasyon içi görünüm | Aksiyon ve görev anı |
+| Üst katman görünümü | Zirve katman görev görünümü |
 |---|---|
-| ![İstasyon içi görünüm](docs/ekran-3-istasyon.png) | ![Aksiyon ve görev anı](docs/ekran-4-aksiyon.png) |
+| ![Üst katman görünümü](docs/ekran-3-ust-katman.png) | ![Zirve katman görev görünümü](docs/ekran-4-zirve-gorev.png) |
 
 ## Özellikler
 
